@@ -1,0 +1,12 @@
+{
+  "name": "stitch",
+  "version": "0.1.0",
+  "description": "Google Stitch MCP server + agent skills for Claude Code. Generate, edit, and export UI screens from text prompts — with design-system awareness.",
+  "author": {
+    "name": "devinilabs",
+    "url": "https://www.devini.io"
+  },
+  "homepage": "https://stitch.withgoogle.com/",
+  "keywords": ["stitch", "google", "ui", "design", "mcp"],
+  "license": "Apache-2.0"
+}

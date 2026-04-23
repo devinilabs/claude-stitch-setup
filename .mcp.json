@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "stitch": {
+      "type": "stdio",
+      "command": "sh",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/start.sh"]
+    }
+  }
+}
